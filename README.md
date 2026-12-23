@@ -10,9 +10,9 @@ Open `index.html` directly in a modern browser. No build or local server is requ
 
 Edit `WORK` at the beginning of the script in `index.html`. Each project has a short animated illustration and a matching still image for reduced motion. Keep the same base filename for the GIF and PNG in `assets/work/`.
 
-## Résumé
+## Resume
 
-The download uses `assets/Nayan_Chellani_Resume.pdf` on HTTP and an embedded copy for direct file access. When updating the PDF, replace the base64 data at the end of `index.html` with the same public version.
+Replace `assets/Nayan_Chellani_Resume.pdf` to update the download. When opening the site directly from disk, some browsers display the PDF in a viewer instead of downloading it.
 
 ## Artwork
 
