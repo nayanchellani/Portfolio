@@ -1,0 +1,19 @@
+{
+  "pen": {
+    "tip": {
+      "x": 6.17,
+      "y": 590.83
+    },
+    "angleDeg": 35,
+    "measuredDeg": 34.981,
+    "reference": "clockwise from upward vertical, tip to finial; rotation already applied"
+  },
+  "bottle": {
+    "mouth": {
+      "cx": 212,
+      "cy": 71,
+      "rx": 105,
+      "ry": 60
+    }
+  }
+}
